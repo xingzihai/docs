@@ -1,5 +1,6 @@
 status: partial
 symbols:
+  Module: This is a non-functional stub. The `vm.Module` class is not currently implemented in Deno.
   measureMemory: This is a non-functional stub.
   compile: The `importModuleDynamically` parameter is not supported.
   createContext: The `importModuleDynamically` parameter is not supported.
